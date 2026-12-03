@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="imagem1.jpg" type="image/x-icon">
+    <!-- titulo da página -->
+    <title>Site de Futebol</title>
+</head>
+
+<body>
+    <header>
+        <center>
+            <!-- titulo página-->
+            <h1> SEJA BEM VINDO AO MEU SITE DO SANTOS FUTEBOL CLUBE!!!</h1>
+            <hr>
+            <p>AQUI VOCÊ VÊ TUDO DO NOSSO TIME DO CORAÇÃO</p>
+            <!--imagem de fundo-->
+            <img src="imagem1.jpg" alt="">
+            <hr>
+        </center>
+    </header>
+
+    <main>
+        <!--lista não ordenada-->
+        <ul>
+            <!--intem da lista que direciona para página externa da santos store-->
+            <li><a href="https://www.santosstore.com.br/"> COMPRAR ITENS NA SANTOS STORE</a></li>
+        </ul>
+        <hr>
+        <hr>
+            <!--lista ordenada-->
+        <ol>
+            <li>ITENS DE TREINO/JOGO</li>
+            <hr>
+            <li>CAMISA DE JOGO</li>
+            <li>MOLETON DE TREINO </li>
+            <li>CAMISA DE TREINO</li>
+            <li>SHORT DE JOGO</li>
+        </ol>
+            <!--lista não ordenada-->
+        <ul>
+            <li>CALÇADOS</li>
+            <hr>
+            <li>CHUTEIRA TRAVA</li>
+            <li>TÊNIS DE TREINO</li>
+            <li>CHUTEIRA SOCYET</li>
+        </ul>
+        <!--cria a tabela-->
+        <table border="2" cellpadding="10" cellspacing="0" width="100%">
+            <thead>
+                <tr>
+                    <th>CHUTEIRA DE TRAVA</th>
+                    <th>TÊNIS DE TREINO</th>
+                    <th>CHUTEIRA SOCYET</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>AZUL</td>
+                    <td>VERMELHA</td>
+                    <td>BRANCA</td>
+                </tr>
+                <tr>
+                    <td>COM AMORTECIMENTO</td>
+                    <td>CANO LONGO</td>
+                    <td>EM GEL</td>
+                </tr>
+                <tr>
+                    <td>PRETA</td>
+                    <td>CINZA</td>
+                    <td>VERDE</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <br>
+        <br>
+        <!--link que direciona para santosstore-->
+        <a href="https://www.santosstore.com.br/">SIGA NOSSA PÁGINA</a>
+        <br>
+        <br>
+
+       
+        <div class="caixa-generica"> </div>
+
+        <!-- SECTION: Seção para interação do usuário posicionada no final -->
+        <section id="cadastro">
+            <h2>SE CADASTRE E SEJA UM SÓCIO TORCEDOR</h2>
+            <!-- Criando o formulário para receber os dados -->
+            <form action="#">
+                <!-- LABEL e INPUT: Rótulos e campos de texto, senha e e-mail -->
+                <label for="nome">NOME COMPLETO:</label>
+                <input type="text" id="nome" placeholder="DIGITE SEU NOME">
+                <label for="email">E-MAIL:</label>
+                <input type="email" id="email" placeholder="seu-email@exemplo.com">
+                <label for="senha">SENHA:</label>
+                <input type="password" id="senha" placeholder="INSIRA SUA SENHA">
+                <!-- BUTTON: Botão interativo para enviar os dados -->
+                <button type="submit">CADASTRAR</button>
+            </form>
+        </section>
+
+        <br>
+        <br>
+
+        <!-- link para assistir gols históricos do santos -->
+        <nav>
+            <a href="https://www.youtube.com/watch?v=qvqm2sKZqsw">CLIQUE E ASSISTA, 10 GOLS ANTOLÓGICOS DO SANTOS.F.C</a>
+            <br>
+            <br>
+        </nav>
+    </main>
+        <!--rodapé com copyrigth-->
+    <footer>
+        <p>&copy; 2026 - DESENVOLVIDO EM HTML. TODOS OS DIREITOS RESERVADOS.</p>
+    </footer>
+</body>
+</html>
